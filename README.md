@@ -1,0 +1,1 @@
+This is a project through The Odin Project wherein I make a receipe website. By the end of this project, I should have a foundational understanding of HTML and fundamental Git commands.
